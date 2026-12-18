@@ -1,0 +1,2 @@
+# The desktop application uses only Python's standard library.
+# For building a standalone .app, build_mac_app.sh installs PyInstaller separately.
