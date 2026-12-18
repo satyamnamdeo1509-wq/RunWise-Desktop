@@ -22,6 +22,8 @@
 | Workspaces | Separate **My running data** and **Demo workspace**; safe reset of demo only |
 | V3 migration | Import an existing V3 `runwise.db` into an **empty** personal desktop database, without modifying the V3 source |
 
+[Watch the 27-second RunWise Desktop demo](docs/runwise-desktop-demo.mp4) · A walkthrough of the demo dashboard, run logging, history, and recovery check-in. No personal running data is shown.
+
 ![RunWise Desktop interface preview](docs/desktop_preview.png)
 
 ## Install and run on your MacBook Air M5
